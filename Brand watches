@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Product - Buy Now</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #ffffff;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff5722;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 600;
+        }
+
+        /* Product Section */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            background: #ffffff;
+            display: flex;
+            flex-wrap: wrap;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .product-image {
+            flex: 1;
+            min-width: 300px;
+            background: #eee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .product-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .product-details {
+            flex: 1;
+            min-width: 300px;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .product-title {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #111;
+        }
+
+        .product-price {
+            font-size: 24px;
+            color: #ff5722;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .product-description {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn-buy {
+            display: inline-block;
+            background: #ff5722;
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 5px;
+            text-align: center;
+            transition: background 0.3s ease;
+        }
+
+        .btn-buy:hover {
+            background: #e64a19;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: #fff;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media(max-width: 768px) {
+            header {
+                padding: 15px 20px;
+            }
+            .product-details {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">BrandName</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Product Section -->
+    <div class="container">
+        <div class="product-image">
+            <!-- Yahan aap apne product ki image ka link dal sakte hain -->
+            <img src="https://via.placeholder.com/400x400" alt="Product Image">
+        </div>
+        <div class="product-details">
+            <h1 class="product-title">Amazing Smart Watch</h1>
+            <div class="product-price">$99.00</div>
+            <p class="product-description">
+                Yeh ek behtareen product hai jo aapki daily life ko asaan banata hai. High quality material aur modern design ke sath aata hai.
+            </p>
+            <a href="#" class="btn-buy">Order Now</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 BrandName. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
